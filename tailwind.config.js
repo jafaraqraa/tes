@@ -1,22 +1,22 @@
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [
-    "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}",
+    "./src/app/**/*.{js,ts,jsx,tsx}",
+    "./src/components/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
     extend: {
       colors: {
-        'lobby-pink': '#F4B6C2',
-        'concierge-mint': '#A8D5BA',
-        'elevator-mustard': '#F2C94C',
-        'bellboy-cream': '#FFF5E1',
-        'uniform-navy': '#2C3E6B',
+        'cream': '#FDFBF7',
+        'beige': '#F5E6D3',
+        'dark-navy': '#0A1128',
+        'soft-pink': '#F4B6C2',
+        'warm-yellow': '#E6C200',
+        'gold': '#D4AF37',
       },
       fontFamily: {
-        jost: ['Jost', 'sans-serif'],
-        futura: ['Jost', 'Futura', 'Futura-Bold', 'Arial', 'sans-serif'],
-        courier: ['"Courier Prime"', 'monospace'],
+        playfair: ['var(--font-playfair)', 'serif'],
+        jakarta: ['var(--font-jakarta)', 'sans-serif'],
       },
     },
   },
